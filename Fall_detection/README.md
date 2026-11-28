@@ -167,14 +167,16 @@ WConv-CRA-YOLO-Fall-Detection/
 
 9. 引用与联系方式
 9.1 引用方式
-论文处于投刊阶段，正式发表后将更新BibTeX引用格式，当前可临时引用：
+论文已正式发表，引用格式如下：
 
 @article{fall_detection,
   title={A lightweight and efficient deep learning model based on improved YOLOv12 for fall detection in college sport activities},
-  author={[Bingxu Cao 1, Lu Zhao 2, Hao Zhao 3, Hao Xi 4, Laixiang Xu 5, Shengyuan Yang 6 and *]},
-  journal={[information]},
+  author={[Bingxu Cao, Lu Zhao, Hao Zhao, Hao Xi, Laixiang Xu, Shengyuan Yang]},
+  journal={[Information]},
   year={2026},
-  note={Manuscript submitted for publication}
+  volume={17},
+  number={7},
+  doi={https://doi.org/10.3390/info17070684}
 }
 
 9.2 联系方式
