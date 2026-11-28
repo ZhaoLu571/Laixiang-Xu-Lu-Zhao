@@ -109,7 +109,7 @@ Wheat_GFT/
 ```bibtex
 @misc{gft_scsa_qa_wheat,
   title  = {GFT-SCSA-QA: Fine-grained Wheat Leaf Disease Classification},
-  author = {Zhao, Lu},
+  author = {Bo Li, Lu Zhao, Tiwei Zeng, Yidan Chen, Hao Zhao, Laixiang Xu},
   year   = {2026},
   note   = {Manuscript submitted for publication}
 }
