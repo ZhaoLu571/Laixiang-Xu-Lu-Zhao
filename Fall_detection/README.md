@@ -171,8 +171,8 @@ WConv-CRA-YOLO-Fall-Detection/
 
 @article{fall_detection,
   title={A lightweight and efficient deep learning model based on improved YOLOv12 for fall detection in college sport activities},
-  author={[作者姓名，待发表时补充]},
-  journal={[期刊名称，待录用后补充]},
+  author={[Bingxu Cao 1, Lu Zhao 2, Hao Zhao 3, Hao Xi 4, Laixiang Xu 5, Shengyuan Yang 6 and *]},
+  journal={[information]},
   year={2026},
   note={Manuscript submitted for publication}
 }
